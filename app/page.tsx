@@ -159,20 +159,13 @@ export default function Home() {
             {/* Content */}
             <div className="p-8 pt-12 text-center">
               {/* Icon */}
-              <div className="w-16 h-16 mx-auto mb-6 bg-emerald-100 dark:bg-emerald-900/30 rounded-full flex items-center justify-center">
-                <svg
-                  className="w-8 h-8 text-emerald-600 dark:text-emerald-400"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={2}
-                    d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
-                  />
-                </svg>
+              <div className="w-16 h-16 mx-auto mb-6  flex items-center justify-center">
+                <Image
+                  src="/hourglass.png"
+                  width={60}
+                  height={60}
+                  alt="Icon "
+                />
               </div>
 
               {/* Title */}
@@ -275,18 +268,25 @@ export default function Home() {
         <div className="container mx-auto px-4 relative z-10">
           <div className="grid lg:grid-cols-12 gap-16 items-center">
             <div className="lg:col-span-7 text-center lg:text-right rtl">
-              <h1 className="text-5xl lg:text-7xl font-bold leading-tight mb-8 mt-24 md:mt-0">
-                <span className="block text-slate-800 dark:text-slate-100 drop-shadow-sm">
-                  تعلم
-                </span>
-                <span className="block text-[#295638] relative">
-                  علم الأحياء
-                  <div className="absolute -bottom-2 right-0 w-32 h-1 bg-[#295638]/20 rounded-full" />
-                </span>
+              <h1 className="text-4xl lg:text-6xl font-bold leading-tight mb-8 mt-24 md:mt-0">
+                <div className="space-y-4">
+                  <span className="block text-[#295638] relative">
+                    العلوم
+                    <div className="absolute -bottom-2 right-0 w-20 md:w-32 h-1 bg-[#295638]/20 rounded-full" />
+                  </span>
+                  <span className="block text-[#295638] relative mr-8">
+                    العلوم المتكامله
+                    <div className="absolute -bottom-2 right-8 w-32 h-1 bg-[#295638]/20 rounded-full" />
+                  </span>
+                  <span className="block text-[#295638] relative mr-16">
+                    الاحياء
+                    <div className="absolute -bottom-2 right-0 w-32 h-1 bg-[#295638]/20 rounded-full" />
+                  </span>
+                </div>
               </h1>
 
               <p className="text-xl lg:text-2xl text-slate-600 dark:text-slate-300 mb-12 leading-relaxed max-w-2xl">
-                <q>هنا حيث يصبح علم الاحياء أبسط مما تتصور </q>
+                <q>هنا حيث تصبح العلوم أبسط مما تتصور </q>
               </p>
 
               <div className="flex flex-col sm:flex-row gap-6 justify-center lg:justify-start mb-16">
